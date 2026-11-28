@@ -1,0 +1,240 @@
+{
+  "source": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+  "generated_at": "2026-11-28T11:43:05.825363",
+  "nodes": [
+    {
+      "id": "md_SKILL_h1_0",
+      "label": "Skill Transcrever Áudio (Whisper)",
+      "type": "heading",
+      "level": 1,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_1",
+      "label": "Script",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_2",
+      "label": "Pré-requisitos",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_3",
+      "label": "`uv` instalado (`/home/user/.local/bin/uv`)",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_4",
+      "label": "Rede para baixar o ambiente + modelo na primeira vez (~300 MB, depois fica em ca",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_5",
+      "label": "Uso",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_code_6",
+      "label": "Code: bash",
+      "type": "code_block",
+      "language": "bash",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_7",
+      "label": "`<arquivo-de-audio>`: caminho do `.ogg`, `.opus`, `.mp3`, `.wav` ou `.m4a`",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_8",
+      "label": "`[modelo]`: `tiny`, `base`, `small` (padrão), `medium`, `large-v3` — maior = mel",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_9",
+      "label": "Exemplo",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_code_10",
+      "label": "Code: bash",
+      "type": "code_block",
+      "language": "bash",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_11",
+      "label": "Saída",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_12",
+      "label": "Segmentos com timestamp impressos no stdout: `[12.3-15.8] texto...`",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_13",
+      "label": "Transcrição completa salva em `/tmp/transcricao.txt`",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_14",
+      "label": "Cabeçalho com idioma detectado e duração do áudio",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_h2_15",
+      "label": "Notas",
+      "type": "heading",
+      "level": 2,
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_16",
+      "label": "A transcrição roda em CPU (`int8`); um áudio de ~30s leva 1–3 min na primeira ve",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_17",
+      "label": "O modelo baixa do Hugging Face para o cache do usuário na primeira execução",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    },
+    {
+      "id": "md_SKILL_list_18",
+      "label": "Se o áudio for longo, prefira `tiny`/`base` para rascunho rápido e `small`/`medi",
+      "type": "list_item",
+      "file": "/home/user/.config/opencode/skills/transcrever-audio-whisper/SKILL.md",
+      "community": 999
+    }
+  ],
+  "edges": [
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_1",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_2",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h2_2",
+      "to": "md_SKILL_list_3",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_2",
+      "to": "md_SKILL_list_4",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_5",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h2_5",
+      "to": "md_SKILL_code_6",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_5",
+      "to": "md_SKILL_list_7",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_5",
+      "to": "md_SKILL_list_8",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_9",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h2_9",
+      "to": "md_SKILL_code_10",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_11",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h2_11",
+      "to": "md_SKILL_list_12",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_11",
+      "to": "md_SKILL_list_13",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_11",
+      "to": "md_SKILL_list_14",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h1_0",
+      "to": "md_SKILL_h2_15",
+      "relation": "section"
+    },
+    {
+      "from": "md_SKILL_h2_15",
+      "to": "md_SKILL_list_16",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_15",
+      "to": "md_SKILL_list_17",
+      "relation": "contains"
+    },
+    {
+      "from": "md_SKILL_h2_15",
+      "to": "md_SKILL_list_18",
+      "relation": "contains"
+    }
+  ]
+}
